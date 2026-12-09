@@ -8,8 +8,8 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'theme': '#B8860B',
-        'theme-dark': '#8B6914',
+        'theme': '#C8202B',
+        'theme-dark': '#8F1820',
       },
       fontFamily: {
         'display': ['"Bebas Neue"', 'sans-serif'],
