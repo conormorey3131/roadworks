@@ -2,13 +2,13 @@
 
 // Featured Car Data
 const featuredCar = {
-    id: 'chris-jzx90',
-    name: "Chris' 500hp JZX90",
-    slug: 'chris-jzx90',
-    tagline: 'BN Style, 1JZ Power, Bronze TE37s',
-    themeColor: '#B8860B',
-    secondaryColor: '#8B6914',
-    owner: 'Chris',
+    id: 'glenns-jzx90-mkii',
+    name: "Glenn's JZX90 MKII",
+    slug: 'glenns-jzx90-mkii',
+    tagline: '712hp Forged 2JZ-GTE, Wonder Shadow Kit & TE37s',
+    themeColor: '#C8202B',
+    secondaryColor: '#8F1820',
+    owner: 'Glenn',
     ownerYoutube: ''
 };
 
