@@ -4,9 +4,9 @@
 
 /* Custom CSS Variables */
 :root {
-    --theme-color: 200, 32, 43;
-    --theme-hex: #C8202B;
-    --theme-dark: #8F1820;
+    --theme-color: 184, 134, 11;
+    --theme-hex: #B8860B;
+    --theme-dark: #8B6914;
     --font-display: 'Bebas Neue', sans-serif;
     --font-body: 'Inter', sans-serif;
 }
