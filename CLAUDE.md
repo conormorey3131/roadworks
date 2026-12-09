@@ -151,12 +151,30 @@ sw.js               — Service worker
 
 ## Blog Post Order (newest first)
 
-1. Chris' 90 (JZX90) — April 10, 2026
-2. Summer Nights — February 24, 2026
-3. Team Fool JZX — February 23, 2026
-4. Sean's EP3 Type R — February 20, 2026
-5. Garry's IS200 — February 6, 2026
-6. Andrew's Sierra — January 29, 2026
-7. Jordon's HCR32 — January 28, 2026
-8. Shane's JZX81 — January 27, 2026
-9. Josh's S15 — January 26, 2024
+1. Glenn's JZX90 MKII — December 9, 2026
+2. Mark's Subaru Impreza P1 — December 9, 2026
+3. Lee's Evo 9 — June 29, 2026
+4. Dave's JZX110 MKII — June 15, 2026
+5. Chris' 90 (JZX90) — April 10, 2026
+6. Summer Nights — February 24, 2026
+7. Team Fool JZX — February 23, 2026
+8. Sean's EP3 Type R — February 20, 2026
+9. Garry's IS200 — February 6, 2026
+10. Andrew's Sierra — January 29, 2026
+11. Jordon's HCR32 — January 28, 2026
+12. Shane's JZX81 — January 27, 2026
+13. Josh's S15 — January 26, 2024
+
+---
+
+## Adding More Photos to an Existing Post
+
+Photos in a post's folder are `NN.webp` (1600px wide). `01` is the hero (and `01.jpg` is the OG/blog-card image), `02`+ are used inline, and **all** photos are listed in the gallery at the bottom. To append a new batch to the gallery:
+
+```
+npm install            # once, installs sharp
+node scripts/add-gallery-photos.js <slug> <folder-with-new-photos>
+# e.g. node scripts/add-gallery-photos.js glenns-jzx90-mkii ~/photos/glenn-batch-2
+```
+
+It converts the new photos to WebP, numbers them after the highest existing `NN.webp`, adds the `.gallery-item` blocks above the `GALLERY-END` marker in `blog/<slug>.html`, and updates the lightbox counter and the homepage "N Images" label. Then review with `git diff` and commit.
