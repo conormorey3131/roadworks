@@ -4,9 +4,9 @@
 
 /* Custom CSS Variables */
 :root {
-    --theme-color: 30, 91, 184;
-    --theme-hex: #1E5BB8;
-    --theme-dark: #143F82;
+    --theme-color: 200, 32, 43;
+    --theme-hex: #C8202B;
+    --theme-dark: #8F1820;
     --font-display: 'Bebas Neue', sans-serif;
     --font-body: 'Inter', sans-serif;
 }
@@ -1166,4 +1166,79 @@ html.dark .progress-bar {
         flex-direction: column;
         gap: 0.5rem;
     }
+}
+
+/* Spec sheet (used by blog posts; previously unstyled) */
+.spec-sheet {
+    border: 1px solid #e5e7eb;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    background: #fff;
+    margin-bottom: 2rem;
+}
+
+.spec-sheet-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    padding: 1rem 1.5rem;
+    background: #111827;
+    color: #fff;
+    border-bottom: 3px solid var(--theme-hex);
+}
+
+.spec-sheet-header h3 {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    letter-spacing: 0.08em;
+    margin: 0;
+    color: #fff;
+}
+
+.spec-sheet-header span {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.spec-sheet-body {
+    padding: 1.5rem;
+}
+
+.spec-sheet-body dl {
+    margin: 0;
+}
+
+.spec-sheet-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #6b7280;
+    margin-bottom: 0.15rem;
+}
+
+.spec-sheet-value {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.45;
+    color: #111827;
+}
+
+html.dark .spec-sheet {
+    background: #111827;
+    border-color: #374151;
+}
+
+html.dark .spec-sheet-header {
+    background: #030712;
+}
+
+html.dark .spec-sheet-label {
+    color: #9ca3af;
+}
+
+html.dark .spec-sheet-value {
+    color: #f3f4f6;
 }
