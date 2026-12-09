@@ -2,13 +2,13 @@
 
 // Featured Car Data
 const featuredCar = {
-    id: 'lees-evo-9',
-    name: "Lee's Evo 9",
-    slug: 'lees-evo-9',
-    tagline: 'FQ-340, 5-year nut-and-bolt restoration',
-    themeColor: '#1E5BB8',
-    secondaryColor: '#143F82',
-    owner: 'Lee',
+    id: 'glenns-jzx90-mkii',
+    name: "Glenn's JZX90 MKII",
+    slug: 'glenns-jzx90-mkii',
+    tagline: '712hp forged 2JZ-GTE, Wonder Shadow kit and TE37s',
+    themeColor: '#C8202B',
+    secondaryColor: '#8F1820',
+    owner: 'Glenn',
     ownerYoutube: ''
 };
 
